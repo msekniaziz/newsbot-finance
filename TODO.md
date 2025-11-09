@@ -1,0 +1,6 @@
+- [x] Add langchain-openai to requirements.txt
+- [x] Update analyst.py to use LangChain's ChatOpenAI with model="gpt-4.1"
+- [x] Add summarize_by_sector method to analyst.py
+- [x] Test the changes (API key needed for full test)
+- [x] Update to use LiteLLM proxy with LITELLM_API_KEY and LITELLM_API_BASE
+- [x] Add langchain-community to requirements.txt
